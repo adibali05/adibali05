@@ -70,7 +70,7 @@ G H Raisoni University, Amravati | Expected graduation: 2028
 - **GitHub:** https://github.com/adibali05
 - **Phone:** +91 8177951978
 - **Email:** adibmuzammilali@gmail.com
-- **Portfolio:** https://adib-ali-ai-portfolio.happyferret32.chatgpt.site
+- **Portfolio:** https://adibali05.github.io/Portfolio/
 ---
 
 <div align="center">
