@@ -64,14 +64,13 @@ I'm a B.Tech Artificial Intelligence student at G H Raisoni University, Amravati
 
 G H Raisoni University, Amravati | Expected graduation: 2028
 
-##   Contact
+## 📫 Connect With Me
 
- **Linkdin:-** djn
- **GitHub:-**ksdj
- **Email:-**kjdfn
- **Mobile no.:-**kjd
- **Instagram:-**wkjer
- **Portfolio:-**wjjnd
+- **LinkedIn:** https://www.linkedin.com/in/adib-ali-8642b639a
+- **GitHub:** https://github.com/adibali05
+- **Phone:** +91 8177951978
+- **Email:** adibmuzammilali@gmail.com
+- **Portfolio:** https://adib-ali-ai-portfolio.happyferret32.chatgpt.site
 ---
 
 <div align="center">
