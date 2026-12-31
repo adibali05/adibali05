@@ -64,6 +64,14 @@ I'm a B.Tech Artificial Intelligence student at G H Raisoni University, Amravati
 
 G H Raisoni University, Amravati | Expected graduation: 2028
 
+##   Contact
+
+ **Linkdin:-** 
+ **GitHub:-**
+ **Email:-**
+ **Mobile no.:-**
+ **Instagram:-**
+ **Portfolio:-**
 ---
 
 <div align="center">
