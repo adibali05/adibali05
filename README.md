@@ -66,12 +66,12 @@ G H Raisoni University, Amravati | Expected graduation: 2028
 
 ##   Contact
 
- **Linkdin:-** 
- **GitHub:-**
- **Email:-**
- **Mobile no.:-**
- **Instagram:-**
- **Portfolio:-**
+ **Linkdin:-** djn
+ **GitHub:-**ksdj
+ **Email:-**kjdfn
+ **Mobile no.:-**kjd
+ **Instagram:-**wkjer
+ **Portfolio:-**wjjnd
 ---
 
 <div align="center">
