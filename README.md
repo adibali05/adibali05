@@ -54,7 +54,9 @@ I'm a B.Tech Artificial Intelligence student at G H Raisoni University, Amravati
 
 ## 🏆 Achievements
 
-- Shortlisted for the RACKATHON 2026–27 finale with DocShield AI.
+- RACKATHON 2026–27 finale with DocShield AI.
+- Internal Smart India Hackhathon 2026.
+- Hack2Ignite National level Hackhathon finale.
 
 ## 🎓 Education
 
